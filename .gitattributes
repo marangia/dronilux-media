@@ -4,3 +4,7 @@
 /bansko-show-720.mp4 filter=lfs diff=lfs merge=lfs -text
 /hero-reel.mp4 filter=lfs diff=lfs merge=lfs -text
 /hero-loop.mp4 filter=lfs diff=lfs merge=lfs -text
+/wedding-clip-names.mp4 filter=lfs diff=lfs merge=lfs -text
+/wedding-clip-date.mp4 filter=lfs diff=lfs merge=lfs -text
+/wedding-clip-symbol.mp4 filter=lfs diff=lfs merge=lfs -text
+/wedding-clip-rings.mp4 filter=lfs diff=lfs merge=lfs -text
