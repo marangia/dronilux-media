@@ -10,3 +10,4 @@
 /wedding-clip-rings.mp4 filter=lfs diff=lfs merge=lfs -text
 /birthday-show-full.mp4 filter=lfs diff=lfs merge=lfs -text
 /birthday-show-full-en.mp4 filter=lfs diff=lfs merge=lfs -text
+/business-logo-show.mp4 filter=lfs diff=lfs merge=lfs -text
