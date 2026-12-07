@@ -8,3 +8,5 @@
 /wedding-clip-date.mp4 filter=lfs diff=lfs merge=lfs -text
 /wedding-clip-symbol.mp4 filter=lfs diff=lfs merge=lfs -text
 /wedding-clip-rings.mp4 filter=lfs diff=lfs merge=lfs -text
+/birthday-show-full.mp4 filter=lfs diff=lfs merge=lfs -text
+/birthday-show-full-en.mp4 filter=lfs diff=lfs merge=lfs -text
