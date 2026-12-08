@@ -11,3 +11,8 @@
 /birthday-show-full.mp4 filter=lfs diff=lfs merge=lfs -text
 /birthday-show-full-en.mp4 filter=lfs diff=lfs merge=lfs -text
 /business-logo-show.mp4 filter=lfs diff=lfs merge=lfs -text
+/vsl-matrimonio.mp4 filter=lfs diff=lfs merge=lfs -text
+/vsl-ricorrenza.mp4 filter=lfs diff=lfs merge=lfs -text
+/vsl-azienda.mp4 filter=lfs diff=lfs merge=lfs -text
+/vsl-territorio.mp4 filter=lfs diff=lfs merge=lfs -text
+/vsl-altro.mp4 filter=lfs diff=lfs merge=lfs -text
